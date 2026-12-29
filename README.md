@@ -1,4 +1,10 @@
 # 📈 Hybrid Financial Forecasting Engine  
+
+> **Known problems: don't rely on the forecast.**
+>
+> - **Its accuracy was never measured.** The code sets 20% of the data aside for testing but doesn't score the model on it. The percentages below are one output, not evidence that such outputs are right.
+> - **The "latest" prediction is out of date.** Rows without a known outcome are dropped, so with a 120-bar horizon the model predicts from a bar that is 120 bars old.
+
 ### Machine Learning + LSTM + Monte Carlo Simulation for Directional Market Prediction
 
 ---
